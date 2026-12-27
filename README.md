@@ -1,38 +1,38 @@
 # AI & OSINT Repository Curator
 
-*Last updated: 2026-12-26 12:03:13 UTC*
+*Last updated: 2026-12-27 12:17:57 UTC*
 
 ## 📊 Collection Summary
 
-- **Total Repositories**: 415
-- **Total Stars**: 1,253,915
+- **Total Repositories**: 416
+- **Total Stars**: 1,259,572
 - **Hidden as off-topic**: 3
 
 ### 🔥 Top Languages
-- **Python**: 296 repositories
+- **Python**: 297 repositories
 - **Go**: 52 repositories
 - **Rust**: 36 repositories
 - **JavaScript**: 31 repositories
 
 ### 🏷️ Popular Topics
 - `security` (145)
-- `mcp` (135)
-- `cybersecurity` (126)
+- `mcp` (136)
+- `cybersecurity` (127)
 - `osint` (112)
 - `ai-agents` (111)
-- `llm` (108)
-- `python` (95)
+- `llm` (107)
+- `python` (96)
 - `ai-security` (81)
+- `ai` (80)
 - `claude-code` (80)
-- `ai` (79)
 
 ### 🗂️ Categories
 - **AI for security**: 141
-- **AI security**: 103
-- **OSINT**: 61
-- **Agent skills MCP**: 43
-- **AI dev tools**: 32
-- **Security tools**: 20
+- **AI security**: 102
+- **OSINT**: 62
+- **Agent skills MCP**: 44
+- **AI dev tools**: 33
+- **Security tools**: 19
 - **Knowledge**: 8
 - **Threat intel**: 4
 - **Other**: 3
@@ -40,7 +40,7 @@
 ## ⭐ Top Repositories
 
 ### 1. [security-audit-skill](https://github.com/cloudflare/security-audit-skill)
-**90,323 ⭐** | **JavaScript** | Updated: 2026-12-17
+**90,476 ⭐** | **JavaScript** | Updated: 2026-12-17
 
 A coding-agent skill that makes an AI agent act as a security auditor: whole-codebase audits, per-change diff reviews in CI, and a six-phase workflow with isolated agents that reproduce findings in a sandbox. Aimed at developers and securit
 
@@ -49,9 +49,9 @@ A coding-agent skill that makes an AI agent act as a security auditor: whole-cod
 ---
 
 ### 2. [ARTEX](https://github.com/BaaRai/ARTEX)
-**53,251 ⭐** | **Go** | Updated: 2026-12-26
+**54,420 ⭐** | **Go** | Updated: 2026-12-27
 
-Self-hosted, model-agnostic multi-agent pentest platform where a planner dispatches workers that run real scanning tools and bind findings to captured HTTP evidence, with approval gates and scope rules.
+Self-hosted, LLM-driven penetration testing platform where a planner decomposes goals and workers run real tools, with findings tied to captured HTTP traffic. Aimed at security testers and bug bounty work.
 
 **Category**: AI for security
 
@@ -60,7 +60,7 @@ Self-hosted, model-agnostic multi-agent pentest platform where a planner dispatc
 ---
 
 ### 3. [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)
-**38,200 ⭐** | **Python** | Updated: 2026-12-10
+**38,243 ⭐** | **Python** | Updated: 2026-12-10
 
 A large collection of structured security skills, mapped to frameworks like MITRE ATT&CK and NIST, that AI coding agents can load for tasks such as analysis, detection and penetration testing. Aimed at security practitioners using agents.
 
@@ -71,7 +71,7 @@ A large collection of structured security skills, mapped to frameworks like MITR
 ---
 
 ### 4. [SkillSpector](https://github.com/NVIDIA/SkillSpector)
-**30,714 ⭐** | **Python** | Updated: 2026-12-18
+**30,806 ⭐** | **Python** | Updated: 2026-12-18
 
 Scans AI agent skills \(Claude Code, Codex, MCP\) for prompt injection, data exfiltration, malicious patterns and supply-chain risks before installation, with terminal, JSON and SARIF output for CI use.
 
@@ -82,7 +82,7 @@ Scans AI agent skills \(Claude Code, Codex, MCP\) for prompt injection, data exf
 ---
 
 ### 5. [Decepticon](https://github.com/BitterSecurity/Decepticon)
-**24,136 ⭐** | **Python** | Updated: 2026-12-26
+**25,256 ⭐** | **Python** | Updated: 2026-12-27
 
 An autonomous AI agent framework for red team penetration testing, run locally via Docker Compose with a terminal CLI. Aimed at security professionals doing authorized testing, with a disclaimer requiring written permission.
 
@@ -93,7 +93,7 @@ An autonomous AI agent framework for red team penetration testing, run locally v
 ---
 
 ### 6. [SWE-agent](https://github.com/SWE-agent/SWE-agent)
-**21,040 ⭐** | **Python** | Updated: 2026-12-21
+**21,044 ⭐** | **Python** | Updated: 2026-12-21
 
 An agent framework where a language model autonomously uses tools to fix GitHub issues, with a documented mode for offensive cybersecurity challenges. Aimed at researchers and developers who want a configurable, hackable coding agent.
 
@@ -104,7 +104,7 @@ An agent framework where a language model autonomously uses tools to fix GitHub 
 ---
 
 ### 7. [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
-**16,913 ⭐** | **Python** | Updated: 2026-08-03
+**16,986 ⭐** | **Python** | Updated: 2026-08-03
 
 An MCP server that connects AI agents such as Claude or GPT to a large set of cybersecurity tools for automated penetration testing, vulnerability discovery and security research, with bundled agent modules for bug bounty and CTF work.
 
@@ -115,7 +115,7 @@ An MCP server that connects AI agents such as Claude or GPT to a large set of cy
 ---
 
 ### 8. [Crucix](https://github.com/calesthio/Crucix)
-**12,308 ⭐** | **JavaScript** | Updated: 2026-05-20
+**12,317 ⭐** | **JavaScript** | Updated: 2026-05-20
 
 A self-hosted OSINT dashboard that pulls data from 27 public feeds such as satellite fire detection, flights, sanctions, markets and conflict data, refreshes every 15 minutes, and sends alerts via Telegram or Discord. Optional LLM layer add
 
@@ -126,7 +126,7 @@ A self-hosted OSINT dashboard that pulls data from 27 public feeds such as satel
 ---
 
 ### 9. [Shadowbroker](https://github.com/BigBodyCobain/Shadowbroker)
-**11,996 ⭐** | **Python** | Updated: 2026-12-24
+**12,002 ⭐** | **Python** | Updated: 2026-12-24
 
 A self-hosted real-time map that aggregates dozens of public OSINT feeds \(aircraft, ships, satellites, CCTV, seismic, conflict data\) and offers an AI agent interface to query and correlate them.
 
@@ -137,9 +137,9 @@ A self-hosted real-time map that aggregates dozens of public OSINT feeds \(aircr
 ---
 
 ### 10. [AiSOC](https://github.com/beenuar/AiSOC)
-**9,619 ⭐** | **Python** | Updated: 2026-12-26
+**9,679 ⭐** | **Python** | Updated: 2026-12-27
 
-Self-hostable security operations platform that ingests telemetry, correlates detections into incidents, and has LLM agents investigate them with recorded decision steps and human-approved responses. Aimed at SOC teams.
+Self-hostable security operations platform that normalizes telemetry, runs detection rules, groups alerts into incidents, and has LLM agents investigate them with recorded steps. A human approves proposed responses.
 
 **Category**: AI for security
 
@@ -148,7 +148,7 @@ Self-hostable security operations platform that ingests telemetry, correlates de
 ---
 
 ### 11. [geo-sleuth](https://github.com/Oldcircle/geo-sleuth)
-**9,024 ⭐** | **Python** | Updated: 2026-12-02
+**9,088 ⭐** | **Python** | Updated: 2026-12-02
 
 A skill for AI coding agents that estimates where a photo was taken using EXIF, OCR, OpenStreetMap geometry, elevation skylines, sun position and imagery, reporting its reasoning as evidence.
 
@@ -159,7 +159,7 @@ A skill for AI coding agents that estimates where a photo was taken using EXIF, 
 ---
 
 ### 12. [robin](https://github.com/apurvsinghgautam/robin)
-**8,621 ⭐** | **Python** | Updated: 2026-10-03
+**8,631 ⭐** | **Python** | Updated: 2026-10-03
 
 Robin uses LLMs to refine queries, filter results from dark web search engines via Tor, and produce investigation summaries. It offers a Streamlit web UI, follow-up questions, and MCP integration for investigators.
 
@@ -170,7 +170,7 @@ Robin uses LLMs to refine queries, filter results from dark web search engines v
 ---
 
 ### 13. [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)
-**8,089 ⭐** | **Python** | Updated: 2026-12-11
+**8,095 ⭐** | **Python** | Updated: 2026-12-11
 
 A platform for scanning AI infrastructure, agents, skills and MCP servers, plus LLM jailbreak evaluation and AI safety compliance checks. Aimed at security teams red teaming AI ecosystems; deployable via Docker or from source.
 
@@ -181,7 +181,7 @@ A platform for scanning AI infrastructure, agents, skills and MCP servers, plus 
 ---
 
 ### 14. [Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)
-**7,782 ⭐** | **Python** | Updated: 2026-12-22
+**7,871 ⭐** | **Python** | Updated: 2026-12-22
 
 A Python library for defining programmable guardrails on LLM and agentic apps, covering jailbreak and prompt-injection checks, unsafe tool-call control, and RAG output verification. Aimed at developers building AI applications.
 
@@ -192,7 +192,7 @@ A Python library for defining programmable guardrails on LLM and agentic apps, c
 ---
 
 ### 15. [artex-global](https://github.com/jiwoochris/artex-global)
-**6,882 ⭐** | **Go** | Updated: 2026-11-19
+**6,898 ⭐** | **Go** | Updated: 2026-11-19
 
 Go backend and Next.js frontend for an LLM multi-agent system that runs autonomous penetration tests, with a multilingual UI. Documentation stresses authorized use only and includes defense and detection guides.
 
@@ -203,7 +203,7 @@ Go backend and Next.js frontend for an LLM multi-agent system that runs autonomo
 ---
 
 ### 16. [agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit)
-**6,862 ⭐** | **Python** | Updated: 2026-12-25
+**6,866 ⭐** | **Python** | Updated: 2026-12-26
 
 A governance toolkit for autonomous AI agents offering policy enforcement \(YAML, OPA, Cedar\), zero-trust identity, execution sandboxing, and tamper-evident audit logs. Aimed at teams deploying agents across frameworks.
 
@@ -214,7 +214,7 @@ A governance toolkit for autonomous AI agents offering policy enforcement \(YAML
 ---
 
 ### 17. [osmedeus](https://github.com/j3ssie/osmedeus)
-**6,705 ⭐** | **Go** | Updated: 2026-11-25
+**6,709 ⭐** | **Go** | Updated: 2026-11-25
 
 A YAML-driven workflow engine for running security scans and reconnaissance across host, Docker, and SSH, with distributed workers, a REST API, and tool-calling LLM agent steps. Aimed at pentesters and bug bounty hunters.
 
@@ -225,7 +225,7 @@ A YAML-driven workflow engine for running security scans and reconnaissance acro
 ---
 
 ### 18. [destructive_command_guard](https://github.com/Dicklesworthstone/destructive_command_guard)
-**6,463 ⭐** | **Rust** | Updated: 2026-12-25
+**6,463 ⭐** | **Rust** | Updated: 2026-12-27
 
 A Rust hook for AI coding agents that blocks destructive shell, git, and filesystem commands before execution. It ships security packs for databases, Kubernetes, Docker, cloud and Terraform, plus CI scan and explain modes.
 
@@ -236,7 +236,7 @@ A Rust hook for AI coding agents that blocks destructive shell, git, and filesys
 ---
 
 ### 19. [Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter)
-**6,410 ⭐** | **Python** | Updated: 2026-11-29
+**6,417 ⭐** | **Python** | Updated: 2026-11-29
 
 A terminal toolkit that uses LLM agents to run bug bounty workflows: recon, scanning with wrapped tools like nuclei and ffuf, validation gating, and report drafting. Aimed at security researchers and bounty hunters.
 
@@ -247,7 +247,7 @@ A terminal toolkit that uses LLM agents to run bug bounty workflows: recon, scan
 ---
 
 ### 20. [user-scanner](https://github.com/kaifcodec/user-scanner)
-**6,159 ⭐** | **Python** | Updated: 2026-12-25
+**6,165 ⭐** | **Python** | Updated: 2026-12-27
 
 Python OSINT suite that checks email registrations and username presence across thousands of platforms, scrapes profile metadata, pivots on discovered handles, and exposes scanning through an MCP server for AI agents. Aimed at investigators
 
@@ -260,14 +260,14 @@ Python OSINT suite that checks email registrations and username presence across 
 ## 🤗 Hugging Face
 
 ### 1. [dealignai/GLM-5.3-CYBERSECURITY-FP8](https://huggingface.co/dealignai/GLM-5.3-CYBERSECURITY-FP8)
-**874 ❤** | **Model** | 112,100 downloads | Updated: 2026-09-08
+**875 ❤** | **Model** | 105,607 downloads | Updated: 2026-09-08
 
 **Tags**: safetensors, glm\_moe\_dsa, abliterated, crack, refusal-removed
 
 ---
 
 ### 2. [WhitzardAgent/CyberSecurity-1M](https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-1M)
-**593 ❤** | **Dataset** | 3,497 downloads | Updated: 2026-05-27
+**617 ❤** | **Dataset** | 3,662 downloads | Updated: 2026-05-27
 
 CyberSecurity-1M A large-scale, multi-source cybersecurity knowledge dataset containing 1.19M records across 16 categories, collected exclusively for academic, non-commercial research purposes. Last updated: 2026-05-27. Disclaimer: This dataset is provided for academic research only. All content is aggregated from publicly available sources. The views, opinions, and information expressed in the d…
 
@@ -275,15 +275,8 @@ CyberSecurity-1M A large-scale, multi-source cybersecurity knowledge dataset con
 
 ---
 
-### 3. [drowzeys/DeepSeek-V4.1-Flash-Abliterated-Cybersecurity-Unleashed](https://huggingface.co/drowzeys/DeepSeek-V4.1-Flash-Abliterated-Cybersecurity-Unleashed)
-**303 ❤** | **Model** | 0 downloads | Updated: 2026-09-14
-
-**Tags**: transformers, deepseek, deepseek-v4.1, deepseek-v4.1-flash, abliterated
-
----
-
-### 4. [WhitzardAgent/CyberSecurity-100B](https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-100B)
-**301 ❤** | **Dataset** | 7,204 downloads | Updated: 2026-06-06
+### 3. [WhitzardAgent/CyberSecurity-100B](https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-100B)
+**318 ❤** | **Dataset** | 7,588 downloads | Updated: 2026-06-06
 
 CyberSecurity-100B A large-scale, quality-filtered cybersecurity corpus extracted from Nemotron-CC-v2, Ultra-FineWeb, Fineweb-Edu-Chinese-V2.1, StarCoderData, and curated seed sources, designed for continual pre-training \(CPT\) of large language models on cybersecurity domain knowledge. Contains \~4.6B English text tokens, \~5.5B Chinese text tokens, \~4.7B code tokens, and \~0.84B seed tokens for a t…
 
@@ -291,8 +284,15 @@ CyberSecurity-100B A large-scale, quality-filtered cybersecurity corpus extracte
 
 ---
 
+### 4. [drowzeys/DeepSeek-V4.1-Flash-Abliterated-Cybersecurity-Unleashed](https://huggingface.co/drowzeys/DeepSeek-V4.1-Flash-Abliterated-Cybersecurity-Unleashed)
+**304 ❤** | **Model** | 0 downloads | Updated: 2026-09-14
+
+**Tags**: transformers, deepseek, deepseek-v4.1, deepseek-v4.1-flash, abliterated
+
+---
+
 ### 5. [AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1](https://huggingface.co/datasets/AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1)
-**202 ❤** | **Dataset** | 9,437 downloads | Updated: 2026-04-22
+**202 ❤** | **Dataset** | 9,626 downloads | Updated: 2026-04-22
 
 Cybersecurity Defense Instruction-Tuning Dataset \(v2.1\) Created by Alican Kiraz TL;DR A ready-to-train dataset of 99,870 high-quality system / user / assistant triples for defensive, alignment-safe cybersecurity SFT training. Apache-2.0 licensed and production-ready. Scope: OWASP Top 10, MITRE ATT&CK, NIST CSF, CIS Controls, ASD Essential 8, modern authentication \(OAuth 2 / OIDC / SAML\), SSL / TL…
 
@@ -301,21 +301,21 @@ Cybersecurity Defense Instruction-Tuning Dataset \(v2.1\) Created by Alican Kira
 ---
 
 ### 6. [protectai/deberta-v3-base-prompt-injection-v2](https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2)
-**134 ❤** | **Model** | 400,029 downloads | Updated: 2026-07-09
+**134 ❤** | **Model** | 395,859 downloads | Updated: 2026-07-09
 
 **Tags**: transformers, onnx, safetensors, deberta-v2, text-classification
 
 ---
 
 ### 7. [protectai/deberta-v3-base-prompt-injection](https://huggingface.co/protectai/deberta-v3-base-prompt-injection)
-**111 ❤** | **Model** | 27,861 downloads | Updated: 2026-07-09
+**111 ❤** | **Model** | 27,531 downloads | Updated: 2026-07-09
 
 **Tags**: transformers, onnx, safetensors, deberta-v2, text-classification
 
 ---
 
 ### 8. [terrorswift/REDCELL-26B-A4B-OSINT-Cyber-APEX-GGUF](https://huggingface.co/terrorswift/REDCELL-26B-A4B-OSINT-Cyber-APEX-GGUF)
-**87 ❤** | **Model** | 10,012 downloads | Updated: 2026-10-13
+**87 ❤** | **Model** | 10,094 downloads | Updated: 2026-10-13
 
 **Tags**: transformers, gguf, osint, cti, threat-intelligence
 
@@ -329,7 +329,7 @@ Cybersecurity Defense Instruction-Tuning Dataset \(v2.1\) Created by Alican Kira
 ---
 
 ### 10. [Necent/llm-jailbreak-prompt-injection-dataset](https://huggingface.co/datasets/Necent/llm-jailbreak-prompt-injection-dataset)
-**76 ❤** | **Dataset** | 1,374 downloads | Updated: 2026-04-11
+**76 ❤** | **Dataset** | 1,359 downloads | Updated: 2026-04-11
 
 LLM Jailbreak & Prompt-Injection Dataset A unified safety dataset combining 30\+ public sources for training LLM guardrails, content moderation classifiers, and response-safety filters. Schema \(orthogonal multi-label, WildGuard-style\) Instead of a single binary is\_dangerous, every example carries four orthogonal labels matching the structure used by AI2 WildGuard, IBM Granite Guardian, and Azure P…
 
@@ -429,4 +429,4 @@ Fine-tuning large language models \(LLMs\) on entirely benign data can inadverte
 
 ---
 
-*Summaries, categories and relevance are written by a language model from each repository's README and can be wrong. Reviewed 418 of 418.*
+*Summaries, categories and relevance are written by a language model from each repository's README and can be wrong. Reviewed 419 of 419.*
