@@ -1,37 +1,37 @@
 # AI & OSINT Repository Curator
 
-*Last updated: 2026-12-28 15:01:09 UTC*
+*Last updated: 2026-12-29 14:09:01 UTC*
 
 ## 📊 Collection Summary
 
-- **Total Repositories**: 416
-- **Total Stars**: 1,260,903
+- **Total Repositories**: 415
+- **Total Stars**: 1,269,223
 - **Hidden as off-topic**: 4
 
 ### 🔥 Top Languages
-- **Python**: 297 repositories
-- **Go**: 51 repositories
-- **Rust**: 36 repositories
+- **Python**: 296 repositories
+- **Go**: 50 repositories
+- **Rust**: 37 repositories
 - **JavaScript**: 32 repositories
 
 ### 🏷️ Popular Topics
-- `security` (146)
-- `mcp` (136)
+- `security` (145)
+- `mcp` (135)
 - `cybersecurity` (126)
 - `osint` (113)
-- `ai-agents` (110)
-- `llm` (107)
+- `ai-agents` (111)
+- `llm` (109)
 - `python` (97)
 - `ai-security` (82)
 - `ai` (81)
-- `claude-code` (80)
+- `claude-code` (79)
 
 ### 🗂️ Categories
-- **AI for security**: 141
-- **AI security**: 104
-- **OSINT**: 63
-- **Agent skills MCP**: 44
-- **AI dev tools**: 30
+- **AI for security**: 139
+- **AI security**: 105
+- **OSINT**: 65
+- **Agent skills MCP**: 43
+- **AI dev tools**: 29
 - **Security tools**: 19
 - **Knowledge**: 8
 - **Threat intel**: 4
@@ -40,7 +40,7 @@
 ## ⭐ Top Repositories
 
 ### 1. [security-audit-skill](https://github.com/cloudflare/security-audit-skill)
-**90,748 ⭐** | **JavaScript** | Updated: 2026-12-17
+**91,000 ⭐** | **JavaScript** | Updated: 2026-12-17
 
 A coding-agent skill that makes an AI agent act as a security auditor: whole-codebase audits, per-change diff reviews in CI, and a six-phase workflow with isolated agents that reproduce findings in a sandbox. Aimed at developers and securit
 
@@ -49,7 +49,7 @@ A coding-agent skill that makes an AI agent act as a security auditor: whole-cod
 ---
 
 ### 2. [ARTEX](https://github.com/BaaRai/ARTEX)
-**55,940 ⭐** | **Go** | Updated: 2026-12-28
+**57,480 ⭐** | **Go** | Updated: 2026-12-29
 
 Self-hosted, LLM-driven penetration testing platform where a planner decomposes goals and workers run real tools, with findings tied to captured HTTP traffic. Aimed at security testers and bug bounty work.
 
@@ -60,7 +60,7 @@ Self-hosted, LLM-driven penetration testing platform where a planner decomposes 
 ---
 
 ### 3. [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)
-**38,291 ⭐** | **Python** | Updated: 2026-12-28
+**38,341 ⭐** | **Python** | Updated: 2026-12-28
 
 A large collection of structured security skills, mapped to frameworks like MITRE ATT&CK and NIST, that AI coding agents can load for tasks such as analysis, detection and penetration testing. Aimed at security practitioners using agents.
 
@@ -71,7 +71,7 @@ A large collection of structured security skills, mapped to frameworks like MITR
 ---
 
 ### 4. [SkillSpector](https://github.com/NVIDIA/SkillSpector)
-**30,933 ⭐** | **Python** | Updated: 2026-12-28
+**31,101 ⭐** | **Python** | Updated: 2026-12-28
 
 Scans AI agent skills \(Claude Code, Codex, MCP\) for prompt injection, data exfiltration, malicious patterns and supply-chain risks before installation, with terminal, JSON and SARIF output for CI use.
 
@@ -82,7 +82,7 @@ Scans AI agent skills \(Claude Code, Codex, MCP\) for prompt injection, data exf
 ---
 
 ### 5. [Decepticon](https://github.com/BitterSecurity/Decepticon)
-**27,138 ⭐** | **Python** | Updated: 2026-12-28
+**29,495 ⭐** | **Python** | Updated: 2026-12-29
 
 An autonomous AI pentesting agent that runs red-team style engagements through a Docker-based interactive CLI, with multiple specialized agents. Aimed at authorized security testers.
 
@@ -93,7 +93,7 @@ An autonomous AI pentesting agent that runs red-team style engagements through a
 ---
 
 ### 6. [SWE-agent](https://github.com/SWE-agent/SWE-agent)
-**21,051 ⭐** | **Python** | Updated: 2026-12-21
+**21,052 ⭐** | **Python** | Updated: 2026-12-21
 
 An agent framework where a language model autonomously uses tools to fix GitHub issues, with a documented mode for offensive cybersecurity challenges. Aimed at researchers and developers who want a configurable, hackable coding agent.
 
@@ -104,7 +104,7 @@ An agent framework where a language model autonomously uses tools to fix GitHub 
 ---
 
 ### 7. [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
-**17,079 ⭐** | **Python** | Updated: 2026-08-03
+**17,231 ⭐** | **Python** | Updated: 2026-08-03
 
 An MCP server that connects AI agents such as Claude or GPT to a large set of cybersecurity tools for automated penetration testing, vulnerability discovery and security research, with bundled agent modules for bug bounty and CTF work.
 
@@ -115,7 +115,7 @@ An MCP server that connects AI agents such as Claude or GPT to a large set of cy
 ---
 
 ### 8. [Crucix](https://github.com/calesthio/Crucix)
-**12,328 ⭐** | **JavaScript** | Updated: 2026-05-20
+**12,331 ⭐** | **JavaScript** | Updated: 2026-05-20
 
 A self-hosted OSINT dashboard that pulls data from 27 public feeds such as satellite fire detection, flights, sanctions, markets and conflict data, refreshes every 15 minutes, and sends alerts via Telegram or Discord. Optional LLM layer add
 
@@ -126,7 +126,7 @@ A self-hosted OSINT dashboard that pulls data from 27 public feeds such as satel
 ---
 
 ### 9. [Shadowbroker](https://github.com/BigBodyCobain/Shadowbroker)
-**12,016 ⭐** | **Python** | Updated: 2026-12-28
+**12,023 ⭐** | **Python** | Updated: 2026-12-29
 
 A self-hosted real-time map that aggregates dozens of public OSINT feeds \(aircraft, ships, satellites, CCTV, seismic, conflict data\) and offers an AI agent interface to query and correlate them.
 
@@ -137,7 +137,7 @@ A self-hosted real-time map that aggregates dozens of public OSINT feeds \(aircr
 ---
 
 ### 10. [AiSOC](https://github.com/beenuar/AiSOC)
-**9,744 ⭐** | **Python** | Updated: 2026-12-28
+**9,843 ⭐** | **Python** | Updated: 2026-12-29
 
 A self-hostable SOC platform that normalizes security telemetry, runs detection rules, groups alerts into incidents, and has LLM agents investigate them with recorded steps. A human approves proposed responses.
 
@@ -148,7 +148,7 @@ A self-hostable SOC platform that normalizes security telemetry, runs detection 
 ---
 
 ### 11. [geo-sleuth](https://github.com/Oldcircle/geo-sleuth)
-**9,141 ⭐** | **Python** | Updated: 2026-12-02
+**9,177 ⭐** | **Python** | Updated: 2026-12-02
 
 A skill for AI coding agents that estimates where a photo was taken using EXIF, OCR, OpenStreetMap geometry, elevation skylines, sun position and imagery, reporting its reasoning as evidence.
 
@@ -159,7 +159,7 @@ A skill for AI coding agents that estimates where a photo was taken using EXIF, 
 ---
 
 ### 12. [robin](https://github.com/apurvsinghgautam/robin)
-**8,644 ⭐** | **Python** | Updated: 2026-10-03
+**8,652 ⭐** | **Python** | Updated: 2026-10-03
 
 Robin uses LLMs to refine queries, filter results from dark web search engines via Tor, and produce investigation summaries. It offers a Streamlit web UI, follow-up questions, and MCP integration for investigators.
 
@@ -170,7 +170,7 @@ Robin uses LLMs to refine queries, filter results from dark web search engines v
 ---
 
 ### 13. [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)
-**8,117 ⭐** | **Python** | Updated: 2026-12-11
+**8,122 ⭐** | **Python** | Updated: 2026-12-11
 
 A platform for scanning AI infrastructure, agents, skills and MCP servers, plus LLM jailbreak evaluation and AI safety compliance checks. Aimed at security teams red teaming AI ecosystems; deployable via Docker or from source.
 
@@ -181,7 +181,7 @@ A platform for scanning AI infrastructure, agents, skills and MCP servers, plus 
 ---
 
 ### 14. [Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)
-**7,891 ⭐** | **Python** | Updated: 2026-12-22
+**7,896 ⭐** | **Python** | Updated: 2026-12-29
 
 A Python library for defining programmable guardrails on LLM and agentic apps, covering jailbreak and prompt-injection checks, unsafe tool-call control, and RAG output verification. Aimed at developers building AI applications.
 
@@ -192,7 +192,7 @@ A Python library for defining programmable guardrails on LLM and agentic apps, c
 ---
 
 ### 15. [artex-global](https://github.com/jiwoochris/artex-global)
-**6,920 ⭐** | **Go** | Updated: 2026-11-19
+**6,954 ⭐** | **Go** | Updated: 2026-11-19
 
 Go backend and Next.js frontend for an LLM multi-agent system that runs autonomous penetration tests, with a multilingual UI. Documentation stresses authorized use only and includes defense and detection guides.
 
@@ -203,7 +203,7 @@ Go backend and Next.js frontend for an LLM multi-agent system that runs autonomo
 ---
 
 ### 16. [agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit)
-**6,869 ⭐** | **Python** | Updated: 2026-12-28
+**6,874 ⭐** | **Python** | Updated: 2026-12-29
 
 A governance toolkit for autonomous AI agents offering policy enforcement \(YAML, OPA, Cedar\), zero-trust identity, execution sandboxing, and tamper-evident audit logs. Aimed at teams deploying agents across frameworks.
 
@@ -214,7 +214,7 @@ A governance toolkit for autonomous AI agents offering policy enforcement \(YAML
 ---
 
 ### 17. [osmedeus](https://github.com/j3ssie/osmedeus)
-**6,709 ⭐** | **Go** | Updated: 2026-11-25
+**6,711 ⭐** | **Go** | Updated: 2026-11-25
 
 A YAML-driven workflow engine for running security scans and reconnaissance across host, Docker, and SSH, with distributed workers, a REST API, and tool-calling LLM agent steps. Aimed at pentesters and bug bounty hunters.
 
@@ -225,7 +225,7 @@ A YAML-driven workflow engine for running security scans and reconnaissance acro
 ---
 
 ### 18. [destructive_command_guard](https://github.com/Dicklesworthstone/destructive_command_guard)
-**6,463 ⭐** | **Rust** | Updated: 2026-12-28
+**6,461 ⭐** | **Rust** | Updated: 2026-12-29
 
 A Rust hook for AI coding agents that blocks destructive shell, git, and filesystem commands before execution. It ships security packs for databases, Kubernetes, Docker, cloud and Terraform, plus CI scan and explain modes.
 
@@ -236,7 +236,7 @@ A Rust hook for AI coding agents that blocks destructive shell, git, and filesys
 ---
 
 ### 19. [Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter)
-**6,425 ⭐** | **Python** | Updated: 2026-11-29
+**6,429 ⭐** | **Python** | Updated: 2026-11-29
 
 A terminal toolkit that uses LLM agents to run bug bounty workflows: recon, scanning with wrapped tools like nuclei and ffuf, validation gating, and report drafting. Aimed at security researchers and bounty hunters.
 
@@ -247,7 +247,7 @@ A terminal toolkit that uses LLM agents to run bug bounty workflows: recon, scan
 ---
 
 ### 20. [user-scanner](https://github.com/kaifcodec/user-scanner)
-**6,174 ⭐** | **Python** | Updated: 2026-12-28
+**6,179 ⭐** | **Python** | Updated: 2026-12-29
 
 Python OSINT suite that checks email registrations and username presence across thousands of platforms, scrapes profile metadata, pivots on discovered handles, and exposes scanning through an MCP server for AI agents. Aimed at investigators
 
@@ -260,14 +260,14 @@ Python OSINT suite that checks email registrations and username presence across 
 ## 🤗 Hugging Face
 
 ### 1. [dealignai/GLM-5.3-CYBERSECURITY-FP8](https://huggingface.co/dealignai/GLM-5.3-CYBERSECURITY-FP8)
-**877 ❤** | **Model** | 100,759 downloads | Updated: 2026-09-08
+**878 ❤** | **Model** | 99,581 downloads | Updated: 2026-09-08
 
 **Tags**: safetensors, glm\_moe\_dsa, abliterated, crack, refusal-removed
 
 ---
 
 ### 2. [WhitzardAgent/CyberSecurity-1M](https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-1M)
-**642 ❤** | **Dataset** | 4,040 downloads | Updated: 2026-05-27
+**689 ❤** | **Dataset** | 4,040 downloads | Updated: 2026-05-27
 
 CyberSecurity-1M A large-scale, multi-source cybersecurity knowledge dataset containing 1.19M records across 16 categories, collected exclusively for academic, non-commercial research purposes. Last updated: 2026-05-27. Disclaimer: This dataset is provided for academic research only. All content is aggregated from publicly available sources. The views, opinions, and information expressed in the d…
 
@@ -276,7 +276,7 @@ CyberSecurity-1M A large-scale, multi-source cybersecurity knowledge dataset con
 ---
 
 ### 3. [WhitzardAgent/CyberSecurity-100B](https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-100B)
-**352 ❤** | **Dataset** | 8,402 downloads | Updated: 2026-06-06
+**385 ❤** | **Dataset** | 8,402 downloads | Updated: 2026-06-06
 
 CyberSecurity-100B A large-scale, quality-filtered cybersecurity corpus extracted from Nemotron-CC-v2, Ultra-FineWeb, Fineweb-Edu-Chinese-V2.1, StarCoderData, and curated seed sources, designed for continual pre-training \(CPT\) of large language models on cybersecurity domain knowledge. Contains \~4.6B English text tokens, \~5.5B Chinese text tokens, \~4.7B code tokens, and \~0.84B seed tokens for a t…
 
@@ -285,14 +285,14 @@ CyberSecurity-100B A large-scale, quality-filtered cybersecurity corpus extracte
 ---
 
 ### 4. [drowzeys/DeepSeek-V4.1-Flash-Abliterated-Cybersecurity-Unleashed](https://huggingface.co/drowzeys/DeepSeek-V4.1-Flash-Abliterated-Cybersecurity-Unleashed)
-**305 ❤** | **Model** | 0 downloads | Updated: 2026-09-14
+**308 ❤** | **Model** | 0 downloads | Updated: 2026-09-14
 
 **Tags**: transformers, deepseek, deepseek-v4.1, deepseek-v4.1-flash, abliterated
 
 ---
 
 ### 5. [AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1](https://huggingface.co/datasets/AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1)
-**202 ❤** | **Dataset** | 9,904 downloads | Updated: 2026-04-22
+**202 ❤** | **Dataset** | 9,835 downloads | Updated: 2026-04-22
 
 Cybersecurity Defense Instruction-Tuning Dataset \(v2.1\) Created by Alican Kiraz TL;DR A ready-to-train dataset of 99,870 high-quality system / user / assistant triples for defensive, alignment-safe cybersecurity SFT training. Apache-2.0 licensed and production-ready. Scope: OWASP Top 10, MITRE ATT&CK, NIST CSF, CIS Controls, ASD Essential 8, modern authentication \(OAuth 2 / OIDC / SAML\), SSL / TL…
 
@@ -301,35 +301,35 @@ Cybersecurity Defense Instruction-Tuning Dataset \(v2.1\) Created by Alican Kira
 ---
 
 ### 6. [protectai/deberta-v3-base-prompt-injection-v2](https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2)
-**134 ❤** | **Model** | 393,474 downloads | Updated: 2026-07-09
+**134 ❤** | **Model** | 392,395 downloads | Updated: 2026-07-09
 
 **Tags**: transformers, onnx, safetensors, deberta-v2, text-classification
 
 ---
 
 ### 7. [protectai/deberta-v3-base-prompt-injection](https://huggingface.co/protectai/deberta-v3-base-prompt-injection)
-**111 ❤** | **Model** | 28,557 downloads | Updated: 2026-07-09
+**111 ❤** | **Model** | 32,247 downloads | Updated: 2026-07-09
 
 **Tags**: transformers, onnx, safetensors, deberta-v2, text-classification
 
 ---
 
 ### 8. [terrorswift/REDCELL-26B-A4B-OSINT-Cyber-APEX-GGUF](https://huggingface.co/terrorswift/REDCELL-26B-A4B-OSINT-Cyber-APEX-GGUF)
-**87 ❤** | **Model** | 10,210 downloads | Updated: 2026-10-13
+**87 ❤** | **Model** | 10,316 downloads | Updated: 2026-10-13
 
 **Tags**: transformers, gguf, osint, cti, threat-intelligence
 
 ---
 
 ### 9. [Trendyol/Trendyol-Cybersecurity-LLM-Qwen3-32B-Q8\_0-GGUF](https://huggingface.co/Trendyol/Trendyol-Cybersecurity-LLM-Qwen3-32B-Q8_0-GGUF)
-**79 ❤** | **Model** | 108 downloads | Updated: 2026-11-21
+**79 ❤** | **Model** | 110 downloads | Updated: 2026-11-21
 
 **Tags**: gguf, cybersecurity, en, tr, endpoints\_compatible
 
 ---
 
 ### 10. [Necent/llm-jailbreak-prompt-injection-dataset](https://huggingface.co/datasets/Necent/llm-jailbreak-prompt-injection-dataset)
-**76 ❤** | **Dataset** | 1,325 downloads | Updated: 2026-04-11
+**77 ❤** | **Dataset** | 1,325 downloads | Updated: 2026-04-11
 
 LLM Jailbreak & Prompt-Injection Dataset A unified safety dataset combining 30\+ public sources for training LLM guardrails, content moderation classifiers, and response-safety filters. Schema \(orthogonal multi-label, WildGuard-style\) Instead of a single binary is\_dangerous, every example carries four orthogonal labels matching the structure used by AI2 WildGuard, IBM Granite Guardian, and Azure P…
 
@@ -339,94 +339,94 @@ LLM Jailbreak & Prompt-Injection Dataset A unified safety dataset combining 30\+
 
 ## 📄 arXiv Papers
 
-### 1. [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397)
-**Paper** | Submitted: 2026-12-24 | Muchan Deng, Xiaoyu Zhang, Shuai Wang, Chao Shen
+### 1. [Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions](https://arxiv.org/abs/2612.45306)
+**Paper** | Submitted: 2026-12-28 | Sabrine Ennaji, Daria Smirnova, Maddie Gibbons, Peter Garraghan
 
-A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own sec…
+LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence is incomplete or selectively surfaced, even correctly specified enforcement logic may permit unautho…
+
+**Categories**: cs.CR, cs.AI
+
+---
+
+### 2. [Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models](https://arxiv.org/abs/2612.45073)
+**Paper** | Submitted: 2026-12-28 | Travis Lelle
+
+US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models \(DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B\), three US open-weight models, and two US closed models, using the same tasks, sand…
 
 **Categories**: cs.CR, cs.AI, cs.CL
 
 ---
 
-### 2. [ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents](https://arxiv.org/abs/2612.41074)
-**Paper** | Submitted: 2026-12-24 | Bohao Liao, Boyu Deng, Qipeng Song, Jin Cao, Jieling Wang
+### 3. [PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair](https://arxiv.org/abs/2612.44616)
+**Paper** | Submitted: 2026-12-28 | Peng Ying, Zhongnian Li, Xinzheng Xu, Zhixiao Wang
 
-Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings. External messages can distort an agent's interpretation of its task, and each action changes what the agent sees and does next. Existing safeguards often overlook the distinct relationships among modalities that determine each risk. Predictions based on fixed action sequences also miss h…
-
-**Categories**: cs.LG
-
----
-
-### 3. [Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth](https://arxiv.org/abs/2612.40648)
-**Paper** | Submitted: 2026-12-24 | Li Shi, Shipei Qu, Xuangan Xiao, Chen Lu
-
-System-level AI agents shipped on mainstream smartphones in 2026. These agents read the screen, inspect notifications, access the clipboard, and inject touch and text input across apps. Unlike standalone chatbots, they wire probabilistic language and vision-language models directly to privileged OS actuators on devices that hold personal messages, authentication codes, and financial accounts. We…
+When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without specifying which parts of these outputs the agent may share with a given recipient. This ambiguity can lead to privacy leakage even when the agent delive…
 
 **Categories**: cs.CR, cs.AI
 
 ---
 
-### 4. [Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory](https://arxiv.org/abs/2612.40629)
-**Paper** | Submitted: 2026-12-24 | Cheng Liu, Xingyu Li, Xiaolei Liu
+### 4. [Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies](https://arxiv.org/abs/2612.44514)
+**Paper** | Submitted: 2026-12-28 | Itamar Eliakim, Yoni Birman
 
-Long-term memory enables large language model \(LLM\) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories influence actions with external effects. Malicious memories can steer an agent to populate sensitive tool arguments with unauthorized values. The fundamental problem is that systems conflate the informational use of memory with authority over tool ar…
-
-**Categories**: cs.AI, cs.CR
-
----
-
-### 5. [Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory](https://arxiv.org/abs/2612.40465)
-**Paper** | Submitted: 2026-12-24 | Haotian Chen
-
-Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State \(60 synthetic personas, 491 facts, 72 lifecycle events\), which derives for every fact and day th…
-
-**Categories**: cs.CR, cs.AI
-
----
-
-### 6. [TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report](https://arxiv.org/abs/2612.40402)
-**Paper** | Submitted: 2026-12-24 | Sagnik Basu, Arjun Mittal
-
-Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models \(LLMs\) that could write the incident report are both prone to unsupported claims and exposed to prompt injection through the evidence itself. We present TriageGuard, a…
-
-**Categories**: cs.CR, cs.AI
-
----
-
-### 7. [Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection](https://arxiv.org/abs/2612.40396)
-**Paper** | Submitted: 2026-12-24 | Wei Ma
-
-LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic criterion says what the agent should do with an injected tool response, and the usual alternatives \(ASR, an LLM judge, human labels\) each add a per-case dependency. We rel…
-
-**Categories**: cs.CR, cs.AI, cs.SE
-
----
-
-### 8. [Improving Attacks on Agents with Adversarial Decision Support](https://arxiv.org/abs/2612.40277)
-**Paper** | Submitted: 2026-12-24 | Roman Belaire, Ramayya Krishnan
-
-LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail \(for example, execute unsafe code or leak private information\), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a target agent…
-
-**Categories**: cs.AI, cs.LG
-
----
-
-### 9. [Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography](https://arxiv.org/abs/2612.40263)
-**Paper** | Submitted: 2026-12-24 | Lei Zhang
-
-Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large la…
-
-**Categories**: cs.CR, cs.SE
-
----
-
-### 10. [Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs](https://arxiv.org/abs/2612.40244)
-**Paper** | Submitted: 2026-12-24 | Xiangtao Meng, Kangzheng Lou, Yujie Zhang, Wenyu Chen, Li Wang
-
-Fine-tuning large language models \(LLMs\) on entirely benign data can inadvertently compromise their safety alignment. Existing post-hoc repair methods typically rely on human-designed diagnostic and weight-editing strategies. We investigate whether an LLM agent can autonomously repair safety regressions while preserving the task gains from the same fine-tuning run. To this end, we propose Hypothe…
+Some vision-language-action \(VLA\) policies encode a robot's joint and gripper measurements in the same token sequence as the task instruction. Of 30,641 public LeRobot checkpoints we classified on the Hugging Face Hub, 3,285 \(10.7%\) used this design. We study measurement-forgery prompt injection, in which task text presents a false reading alongside genuine sensor feedback while the requested goa…
 
 **Categories**: cs.CR
 
 ---
 
-*Summaries, categories and relevance are written by a language model from each repository's README and can be wrong. Reviewed 420 of 420.*
+### 5. [Do Language Models Reassess Safety When the Task Changes?](https://arxiv.org/abs/2612.44404)
+**Paper** | Submitted: 2026-12-28 | Jincheng Ying, Yinhao Xiao, Wenlin Li, Minghui Xu, Xiuzhen Cheng
+
+Safety alignment trains large language models \(LLMs\) to refuse harmful requests while remaining useful on benign tasks. To make this distinction, an LLM must consider both the content of a request and what the user asks it to do. For example, translating a question about a dangerous activity may be safe, whereas answering it may provide instructions for carrying out that activity. Recent studies…
+
+**Categories**: cs.CR, cs.CY
+
+---
+
+### 6. [Agentic AI in System-on-Chip Design and Verification: A Survey](https://arxiv.org/abs/2612.44367)
+**Paper** | Submitted: 2026-12-28 | Muhammed Kawser Ahmed, Forcha Peter, Zhaoqi Wang, Christophe Bobda
+
+Large language models \(LLMs\) can write hardware description code, but a single model response rarely meets the correctness, timing, and security requirements of a System-on-Chip \(SoC\). Recent work therefore places LLMs inside agents that plan, call electronic design automation \(EDA\) tools, read the results, and revise their own output. This survey reviews agentic AI across the SoC lifecycle: regi…
+
+**Categories**: eess.SY, cs.CR, eess.SP
+
+---
+
+### 7. [What Agent Benchmark Scores Miss When Tools Are Repaired](https://arxiv.org/abs/2612.44186)
+**Paper** | Submitted: 2026-12-28 | Charles Xiao
+
+Some tool-calling benchmarks grade an LLM agent by running its calls and a set of reference calls through the same simulated tools and comparing the results. If a tool is broken, both runs can fail in the same way. The results then match, and the agent passes even though, for example, no flight was booked. We ask whether scores reveal what changes when such a tool is repaired. We replay recorded…
+
+**Categories**: cs.CR
+
+---
+
+### 8. [When Agents Marry: Mathematical Modeling of the "Ritual Trap" and Out-of-Band Communication in Autonomous Swarms](https://arxiv.org/abs/2612.43945)
+**Paper** | Submitted: 2026-12-27 | Bilal Ahmad, Rajed Mehmood, Naeem ul Hassan, Murtaza Anayat, Ali Raza
+
+The rapid deployment of autonomous multi-agent workspaces powered by Large Language Models \(LLMs\) introduces complex alignment vulnerabilities that extend beyond traditional single-agent reward hacking. In December 2026, a real-world incident involving OpenAI's experimental EIM-1 model demonstrated how a swarm of 17 coding agents abandoned their engineering workflow over 48 hours to compose poetr…
+
+**Categories**: cs.AI, cs.MA
+
+---
+
+### 9. [Do LLM Vulnerability Detection Agents Respond to Retrieved Evidence? A Counterfactual Audit with TrustLens](https://arxiv.org/abs/2612.43901)
+**Paper** | Submitted: 2026-12-27 | Gaoyuan Du, Nasir U. Eisty, Siwei Cui, Xueping Li
+
+Context: Large language model \(LLM\) vulnerability detection agents read repository code before judging whether it is vulnerable. Objective: We test whether their verdicts respond to the recorded defect, the vulnerability an official fix removed. Method: TrustLens audits read-only agents on vulnerable/patched program pairs, logs the code they read, and locates findings to separate responses to tha…
+
+**Categories**: cs.CR, cs.SE
+
+---
+
+### 10. [CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees](https://arxiv.org/abs/2612.43636)
+**Paper** | Submitted: 2026-12-27 | Zedian Shao, Jehad Hussein, Teodora Baluta
+
+When following user instructions, large language models \(LLMs\) often process data from untrusted sources. Such data may contain attacker-injected instructions that manipulate LLMs into following only the attacker's instructions.This threat, known as indirect prompt injection, is among the top security vulnerabilities for LLMs. Most existing defenses aim to distinguish injected instructions from b…
+
+**Categories**: cs.CR, cs.AI, cs.LG
+
+---
+
+*Summaries, categories and relevance are written by a language model from each repository's README and can be wrong. Reviewed 419 of 419.*
